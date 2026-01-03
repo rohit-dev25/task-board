@@ -1,13 +1,3 @@
-Option 1: Edit directly on GitHub
-
-Go to your repo: https://github.com/rohit-dev25/task-board
-
-Click on README.md file.
-
-Click the pencil icon (Edit this file).
-
-Replace the existing text with your own README content. For example:
-
 # Task Board
 
 A simple task management app (Kanban style) built with React and Firebase.
